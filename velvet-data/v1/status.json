@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:20:48.635Z",
+  "generatedAt": "2026-11-30T19:31:09.436Z",
   "monitoringStartedAt": "2026-07-06T06:00:00.033Z",
   "services": [
     {
@@ -12,8 +12,8 @@
           "id": "audaxic-brand-site-ipv4",
           "protocol": "ipv4",
           "status": "operational",
-          "checkedAt": "2026-11-30T19:00:38.509Z",
-          "responseTimeMs": 247
+          "checkedAt": "2026-11-30T19:30:46.039Z",
+          "responseTimeMs": 471
         }
       ],
       "dailyAvailability": [
@@ -754,7 +754,7 @@
         },
         {
           "date": "2026-11-30",
-          "monitoredSeconds": 69648,
+          "monitoredSeconds": 70269,
           "unavailableSeconds": 0
         }
       ]
@@ -768,8 +768,8 @@
           "id": "audaxic-memory-site-ipv4",
           "protocol": "ipv4",
           "status": "operational",
-          "checkedAt": "2026-11-30T19:00:38.752Z",
-          "responseTimeMs": 215
+          "checkedAt": "2026-11-30T19:30:46.726Z",
+          "responseTimeMs": 659
         }
       ],
       "dailyAvailability": [
@@ -1510,7 +1510,7 @@
         },
         {
           "date": "2026-11-30",
-          "monitoredSeconds": 69648,
+          "monitoredSeconds": 70269,
           "unavailableSeconds": 0
         }
       ]
@@ -1524,8 +1524,8 @@
           "id": "memory-api-ipv4",
           "protocol": "ipv4",
           "status": "operational",
-          "checkedAt": "2026-11-30T19:00:39.301Z",
-          "responseTimeMs": 528
+          "checkedAt": "2026-11-30T19:30:47.871Z",
+          "responseTimeMs": 1126
         }
       ],
       "dailyAvailability": [
@@ -2266,7 +2266,7 @@
         },
         {
           "date": "2026-11-30",
-          "monitoredSeconds": 69648,
+          "monitoredSeconds": 70269,
           "unavailableSeconds": 0
         }
       ]
