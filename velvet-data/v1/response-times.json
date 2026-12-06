@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T13:31:05.068Z",
+  "generatedAt": "2026-12-06T14:01:07.780Z",
   "monitoringStartedAt": "2026-07-06T06:00:00.033Z",
   "series": [
     {
@@ -23703,6 +23703,10 @@
         {
           "timestamp": "2026-12-06T13:30:41.242Z",
           "responseTimeMs": 123
+        },
+        {
+          "timestamp": "2026-12-06T14:00:39.311Z",
+          "responseTimeMs": 126
         }
       ]
     },
@@ -47390,6 +47394,10 @@
         {
           "timestamp": "2026-12-06T13:30:41.480Z",
           "responseTimeMs": 202
+        },
+        {
+          "timestamp": "2026-12-06T14:00:39.518Z",
+          "responseTimeMs": 163
         }
       ]
     },
@@ -71105,6 +71113,10 @@
         {
           "timestamp": "2026-12-06T13:30:42.246Z",
           "responseTimeMs": 740
+        },
+        {
+          "timestamp": "2026-12-06T14:00:40.308Z",
+          "responseTimeMs": 759
         }
       ]
     }
