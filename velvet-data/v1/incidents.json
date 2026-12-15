@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T23:50:51.723Z",
+  "generatedAt": "2026-12-15T03:10:49.483Z",
   "events": [
     {
       "id": "incident-1",
@@ -25,6 +25,18 @@
       ],
       "startsAt": "2026-11-03T20:02:30.000Z",
       "endsAt": "2026-11-09T17:34:23.000Z"
+    },
+    {
+      "id": "incident-7",
+      "kind": "incident",
+      "state": "open",
+      "title": "Memory API is down",
+      "summary": "In [`3ab3464`](https://github.com/Audaxic/status-page/commit/3ab346421c8dd9ea810c92dec14a00ab63a1121f\n), Memory API (https://memory-api.audaxic.com/health) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+      "affectedServiceIds": [
+        "memory-api"
+      ],
+      "startsAt": "2026-12-15T03:01:07.000Z",
+      "endsAt": null
     }
   ]
 }
