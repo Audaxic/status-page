@@ -1,54 +1,5 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T00:50:58.613Z",
-  "events": [
-    {
-      "id": "incident-1",
-      "kind": "incident",
-      "state": "resolved",
-      "title": "Memory API is down",
-      "summary": "In [`24ff182`](https://github.com/Audaxic/status-page/commit/24ff182f85b055754961a5b92e84d93281aa631d\n), Memory API (https://memory-api.audaxic.com/health) was **down**:\n- HTTP code: 503\n- Response time: 295 ms\n",
-      "affectedServiceIds": [
-        "memory-api"
-      ],
-      "startsAt": "2026-08-01T09:22:11.000Z",
-      "endsAt": "2026-08-01T10:57:06.000Z"
-    },
-    {
-      "id": "incident-4",
-      "kind": "incident",
-      "state": "resolved",
-      "title": "Memory API is down",
-      "summary": "In [`d2e3e0c`](https://github.com/Audaxic/status-page/commit/d2e3e0cfa8757cb41beb42aadc37dfd10000961c\n), Memory API (https://memory-api.audaxic.com/health) was **down**:\n- HTTP code: 503\n- Response time: 5442 ms\n",
-      "affectedServiceIds": [
-        "memory-api"
-      ],
-      "startsAt": "2026-11-03T20:02:30.000Z",
-      "endsAt": "2026-11-09T17:34:23.000Z"
-    },
-    {
-      "id": "incident-7",
-      "kind": "incident",
-      "state": "open",
-      "title": "Memory API is down",
-      "summary": "In [`3ab3464`](https://github.com/Audaxic/status-page/commit/3ab346421c8dd9ea810c92dec14a00ab63a1121f\n), Memory API (https://memory-api.audaxic.com/health) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
-      "affectedServiceIds": [
-        "memory-api"
-      ],
-      "startsAt": "2026-12-15T03:01:07.000Z",
-      "endsAt": null
-    },
-    {
-      "id": "incident-8",
-      "kind": "incident",
-      "state": "open",
-      "title": "Audaxic Brand Site is down",
-      "summary": "In [`4e3c55d`](https://github.com/Audaxic/status-page/commit/4e3c55d9a4d2d525a4b76403448aa64e0a3ffee6\n), Audaxic Brand Site (https://audaxic.com) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
-      "affectedServiceIds": [
-        "audaxic-brand-site"
-      ],
-      "startsAt": "2026-12-22T12:11:06.000Z",
-      "endsAt": null
-    }
-  ]
+  "generatedAt": "2026-12-23T01:02:02.366Z",
+  "events": []
 }
