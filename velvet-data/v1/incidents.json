@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T12:53:57.473Z",
+  "generatedAt": "2026-12-25T13:03:09.531Z",
   "events": [
     {
       "id": "incident-1",
@@ -29,38 +29,26 @@
     {
       "id": "incident-7",
       "kind": "incident",
-      "state": "open",
+      "state": "resolved",
       "title": "Memory API is down",
       "summary": "In [`3ab3464`](https://github.com/Audaxic/status-page/commit/3ab346421c8dd9ea810c92dec14a00ab63a1121f\n), Memory API (https://memory-api.audaxic.com/health) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
       "affectedServiceIds": [
         "memory-api"
       ],
       "startsAt": "2026-12-15T03:01:07.000Z",
-      "endsAt": null
+      "endsAt": "2026-12-25T13:00:39.000Z"
     },
     {
       "id": "incident-8",
       "kind": "incident",
-      "state": "open",
+      "state": "resolved",
       "title": "Audaxic Brand Site is down",
       "summary": "In [`4e3c55d`](https://github.com/Audaxic/status-page/commit/4e3c55d9a4d2d525a4b76403448aa64e0a3ffee6\n), Audaxic Brand Site (https://audaxic.com) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
       "affectedServiceIds": [
         "audaxic-brand-site"
       ],
       "startsAt": "2026-12-22T12:11:06.000Z",
-      "endsAt": null
-    },
-    {
-      "id": "incident-9",
-      "kind": "incident",
-      "state": "open",
-      "title": "Audaxic Memory Site is down",
-      "summary": "In [`894a229`](https://github.com/Audaxic/status-page/commit/894a2295f3bd6eb5190f917e9822e9b36e7202e7\n), Audaxic Memory Site (https://memory.audaxic.com) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
-      "affectedServiceIds": [
-        "audaxic-memory-site"
-      ],
-      "startsAt": "2026-12-25T12:51:24.000Z",
-      "endsAt": null
+      "endsAt": "2026-12-25T13:00:32.000Z"
     }
   ]
 }

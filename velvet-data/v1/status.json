@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T12:53:57.473Z",
+  "generatedAt": "2026-12-25T13:03:09.531Z",
   "monitoringStartedAt": "2026-07-06T06:00:00.033Z",
   "services": [
     {
       "id": "audaxic-brand-site",
       "name": "Audaxic Brand Site",
-      "status": "outage",
+      "status": "operational",
       "checks": [
         {
           "id": "audaxic-brand-site-ipv4",
           "protocol": "ipv4",
-          "status": "outage",
-          "checkedAt": "2026-12-25T12:51:01.772Z",
-          "responseTimeMs": 0
+          "status": "operational",
+          "checkedAt": "2026-12-25T13:02:25.586Z",
+          "responseTimeMs": 156
         }
       ],
       "dailyAvailability": [
@@ -879,22 +879,22 @@
         },
         {
           "date": "2026-12-25",
-          "monitoredSeconds": 46437,
-          "unavailableSeconds": 175
+          "monitoredSeconds": 46989,
+          "unavailableSeconds": 569
         }
       ]
     },
     {
       "id": "audaxic-memory-site",
       "name": "Audaxic Memory Site",
-      "status": "outage",
+      "status": "operational",
       "checks": [
         {
           "id": "audaxic-memory-site-ipv4",
           "protocol": "ipv4",
-          "status": "outage",
-          "checkedAt": "2026-12-25T12:51:23.508Z",
-          "responseTimeMs": 0
+          "status": "operational",
+          "checkedAt": "2026-12-25T13:02:25.769Z",
+          "responseTimeMs": 149
         }
       ],
       "dailyAvailability": [
@@ -1760,22 +1760,22 @@
         },
         {
           "date": "2026-12-25",
-          "monitoredSeconds": 46437,
-          "unavailableSeconds": 153
+          "monitoredSeconds": 46989,
+          "unavailableSeconds": 550
         }
       ]
     },
     {
       "id": "memory-api",
       "name": "Memory API",
-      "status": "outage",
+      "status": "operational",
       "checks": [
         {
           "id": "memory-api-ipv4",
           "protocol": "ipv4",
-          "status": "outage",
-          "checkedAt": "2026-12-25T12:51:47.026Z",
-          "responseTimeMs": 0
+          "status": "operational",
+          "checkedAt": "2026-12-25T13:02:26.417Z",
+          "responseTimeMs": 618
         }
       ],
       "dailyAvailability": [
@@ -2641,8 +2641,8 @@
         },
         {
           "date": "2026-12-25",
-          "monitoredSeconds": 46437,
-          "unavailableSeconds": 130
+          "monitoredSeconds": 46989,
+          "unavailableSeconds": 530
         }
       ]
     }
