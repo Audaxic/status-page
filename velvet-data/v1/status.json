@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T01:01:14.732Z",
+  "generatedAt": "2026-12-30T01:13:05.120Z",
   "monitoringStartedAt": "2026-07-06T06:00:00.033Z",
   "services": [
     {
@@ -904,7 +904,7 @@
         },
         {
           "date": "2026-12-30",
-          "monitoredSeconds": 3674,
+          "monitoredSeconds": 4385,
           "unavailableSeconds": 0
         }
       ]
@@ -1810,7 +1810,7 @@
         },
         {
           "date": "2026-12-30",
-          "monitoredSeconds": 3674,
+          "monitoredSeconds": 4385,
           "unavailableSeconds": 0
         }
       ]
@@ -1818,14 +1818,14 @@
     {
       "id": "memory-api",
       "name": "Memory API",
-      "status": "operational",
+      "status": "outage",
       "checks": [
         {
           "id": "memory-api-ipv4",
           "protocol": "ipv4",
-          "status": "operational",
-          "checkedAt": "2026-12-30T01:00:48.920Z",
-          "responseTimeMs": 697
+          "status": "outage",
+          "checkedAt": "2026-12-30T01:10:44.275Z",
+          "responseTimeMs": 790
         }
       ],
       "dailyAvailability": [
@@ -2716,8 +2716,8 @@
         },
         {
           "date": "2026-12-30",
-          "monitoredSeconds": 3674,
-          "unavailableSeconds": 0
+          "monitoredSeconds": 4385,
+          "unavailableSeconds": 140
         }
       ]
     }
