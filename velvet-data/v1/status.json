@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T23:51:19.795Z",
+  "generatedAt": "2026-12-31T00:01:46.357Z",
   "monitoringStartedAt": "2026-07-06T06:00:00.033Z",
   "services": [
     {
@@ -12,8 +12,8 @@
           "id": "audaxic-brand-site-ipv4",
           "protocol": "ipv4",
           "status": "operational",
-          "checkedAt": "2026-12-30T23:31:02.429Z",
-          "responseTimeMs": 186
+          "checkedAt": "2026-12-31T00:01:01.653Z",
+          "responseTimeMs": 205
         }
       ],
       "dailyAvailability": [
@@ -904,7 +904,12 @@
         },
         {
           "date": "2026-12-30",
-          "monitoredSeconds": 85879,
+          "monitoredSeconds": 86400,
+          "unavailableSeconds": 0
+        },
+        {
+          "date": "2026-12-31",
+          "monitoredSeconds": 106,
           "unavailableSeconds": 0
         }
       ]
@@ -918,8 +923,8 @@
           "id": "audaxic-memory-site-ipv4",
           "protocol": "ipv4",
           "status": "operational",
-          "checkedAt": "2026-12-30T23:31:02.719Z",
-          "responseTimeMs": 255
+          "checkedAt": "2026-12-31T00:01:01.875Z",
+          "responseTimeMs": 194
         }
       ],
       "dailyAvailability": [
@@ -1810,7 +1815,12 @@
         },
         {
           "date": "2026-12-30",
-          "monitoredSeconds": 85879,
+          "monitoredSeconds": 86400,
+          "unavailableSeconds": 0
+        },
+        {
+          "date": "2026-12-31",
+          "monitoredSeconds": 106,
           "unavailableSeconds": 0
         }
       ]
@@ -1824,8 +1834,8 @@
           "id": "memory-api-ipv4",
           "protocol": "ipv4",
           "status": "outage",
-          "checkedAt": "2026-12-30T23:31:16.652Z",
-          "responseTimeMs": 690
+          "checkedAt": "2026-12-31T00:01:15.641Z",
+          "responseTimeMs": 307
         }
       ],
       "dailyAvailability": [
@@ -2716,8 +2726,13 @@
         },
         {
           "date": "2026-12-30",
-          "monitoredSeconds": 85879,
-          "unavailableSeconds": 81635
+          "monitoredSeconds": 86400,
+          "unavailableSeconds": 82155
+        },
+        {
+          "date": "2026-12-31",
+          "monitoredSeconds": 106,
+          "unavailableSeconds": 106
         }
       ]
     }
